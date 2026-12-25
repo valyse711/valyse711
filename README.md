@@ -30,7 +30,7 @@ motto: "If it runs on my machine, I can figure out how it works."
 ### `// languages`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,java,cpp&theme=dark" alt="Python, JavaScript, TypeScript, Java, C++" />
+  <img src="https://skillicons.dev/icons?i=py,asm,rust,java,cpp&theme=dark" alt="Python, Assembly, Rust, Java, C++" />
 </p>
 
 <p align="center">
